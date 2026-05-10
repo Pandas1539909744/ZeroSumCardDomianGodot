@@ -1,0 +1,96 @@
+[gd_scene load_steps=4 format=3 uid="uid://tf3tqk4r6s6u"]
+
+[ext_resource type="Script" path="res://scripts/card_album.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://b1oiqeoxqjq3h" path="res://scenes/card_entry.tscn" id="2_entry"]
+[ext_resource type="Texture2D" uid="uid://d4f0ou3vmln2o" path="res://assets/images/背景/主菜单.jpg" id="3_bg"]
+
+[node name="CardAlbum" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="."]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 16
+
+[node name="Root" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="TopBar" type="HBoxContainer" parent="Margin/Root"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="Margin/Root/TopBar"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "图鉴"
+vertical_alignment = 1
+
+[node name="Hint" type="Label" parent="Margin/Root/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 14
+text = "A：上一页    D：下一页"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PageLabel" type="Label" parent="Margin/Root/TopBar"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "第 1 / 1 页"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="CardRow" type="HBoxContainer" parent="Margin/Root"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Slot0" parent="Margin/Root/CardRow" instance=ExtResource("2_entry")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Slot1" parent="Margin/Root/CardRow" instance=ExtResource("2_entry")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Slot2" parent="Margin/Root/CardRow" instance=ExtResource("2_entry")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Slot3" parent="Margin/Root/CardRow" instance=ExtResource("2_entry")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3

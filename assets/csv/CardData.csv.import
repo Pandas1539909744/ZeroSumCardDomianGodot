@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bxkyyfdj6hbyt"
+
+[deps]
+
+files=["res://assets/csv/CardData.品质.translation", "res://assets/csv/CardData.费用.translation", "res://assets/csv/CardData.描述.translation", "res://assets/csv/CardData.类型.translation", "res://assets/csv/CardData.卡图就绪.translation", "res://assets/csv/CardData.程序就绪.translation", "res://assets/csv/CardData.程序模块.translation"]
+
+source_file="res://assets/csv/CardData.csv"
+dest_files=["res://assets/csv/CardData.品质.translation", "res://assets/csv/CardData.费用.translation", "res://assets/csv/CardData.描述.translation", "res://assets/csv/CardData.类型.translation", "res://assets/csv/CardData.卡图就绪.translation", "res://assets/csv/CardData.程序就绪.translation", "res://assets/csv/CardData.程序模块.translation"]
+
+[params]
+
+compress=true
+delimiter=0
